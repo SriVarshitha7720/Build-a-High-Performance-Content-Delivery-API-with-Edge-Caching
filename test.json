@@ -1,0 +1,51 @@
+{
+  "name": "high-performance-content-delivery-api",
+  "version": "1.0.0",
+  "description": "API with Edge Caching, ETags, and Immutable Versioning",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest --verbose",
+    "benchmark": "node scripts/benchmark.js",
+    "migrate": "knex migrate:latest",
+    "seed": "knex seed:run"
+  },
+  "keywords": [
+    "cdn",
+    "caching",
+    "fastify",
+    "etag",
+    "performance"
+  ],
+  "author": "Gemini-AI-Collaborator",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.450.0",
+    "@aws-sdk/lib-storage": "^3.999.0",
+    "@fastify/cors": "^8.4.1",
+    "@fastify/multipart": "^9.4.0",
+    "@fastify/postgres": "^6.0.2",
+    "@fastify/redis": "^7.2.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "fastify": "^5.7.4",
+    "knex": "^3.1.0",
+    "pg": "^8.18.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^6.3.3"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "type": "commonjs"
+}

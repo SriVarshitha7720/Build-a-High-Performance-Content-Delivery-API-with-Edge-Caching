@@ -1,0 +1,8 @@
+# submission.yml
+setup:
+  - command: "npm install"
+  - command: "docker-compose build"
+test:
+  - command: "docker-compose run --rm app npm test"
+benchmark:
+  - command: "docker-compose run --rm app python scripts/run_benchmark.py"
